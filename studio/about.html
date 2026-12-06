@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ece9e2">
+<title>关于我 · 陈嘉宏 / CHEN JIAHONG</title>
+<meta name="description" content="陈嘉宏：表演艺术本科，香港岭南大学 MScATB 硕士在读。内容创作、AI 影像与品牌视觉。">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  try {
+    var hasSpace = new URLSearchParams(location.search).has('space');
+    var storedSpace = false;
+    try { storedSpace = sessionStorage.getItem('spaceTransition') === '1'; } catch (e) {}
+    if (hasSpace || storedSpace) {
+      document.documentElement.classList.add('is-arriving');
+    }
+  } catch (e) {}
+  document.documentElement.classList.add('js');
+</script>
+<noscript><style>#preloader{display:none!important}body.is-loading{overflow:auto!important}.js .reveal{opacity:1!important;transform:none!important}.page-transition{display:none!important}</style></noscript>
+</head>
+<body class="page page-about" data-page="about" data-page-file="about.html">
+
+<div class="page-transition" id="pageTransition" aria-hidden="true">
+  <div class="pt-paper">
+    <div class="pt-head">
+      <span>CHEN JIAHONG / PORTFOLIO 2026</span>
+      <span class="pt-num" id="ptNum">01 / 05</span>
+    </div>
+    <div class="pt-center">
+      <span class="pt-en" id="ptEn">ABOUT</span>
+      <span class="pt-cn" id="ptCn">关于我</span>
+      <span class="pt-rule" aria-hidden="true"></span>
+      <span class="pt-status"><i aria-hidden="true"></i> PRINTING PAGE</span>
+    </div>
+    <div class="pt-foot">
+      <span>SHENZHEN · CHINA / 2026</span>
+      <span class="pt-barcode" aria-hidden="true"></span>
+    </div>
+  </div>
+  <div class="pt-printer" aria-hidden="true">
+    <span class="pt-slot"></span>
+    <span class="pt-knob pt-knob-1"></span>
+    <span class="pt-knob pt-knob-2"></span>
+    <span class="pt-led"></span>
+    <span class="pt-brand">JIAHONG / PRINT</span>
+  </div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<header class="site-nav" id="siteNav">
+  <a class="brand" href="index.html" aria-label="陈嘉宏 个人简历 首页">
+    <span class="brand-cn">陈嘉宏</span>
+    <span class="brand-en">CHEN JIAHONG</span>
+    <span class="brand-year">PORTFOLIO 2026</span>
+  </a>
+  <nav class="nav-menu" aria-label="主导航">
+      <a href="about.html" data-page="about" class="is-current" aria-current="page">关于我</a>
+      <a href="experience.html" data-page="experience">个人经历</a>
+      <a href="work.html" data-page="work">代表作品</a>
+      <a href="library.html" data-page="library">作品库</a>
+      <a href="contact.html" data-page="contact" class="nav-contact" data-magnetic>联系</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="打开菜单">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="移动端导航">
+      <a href="about.html" data-page="about" class="is-current" aria-current="page"><span>01</span>关于我</a>
+      <a href="experience.html" data-page="experience"><span>02</span>个人经历</a>
+      <a href="work.html" data-page="work"><span>03</span>代表作品</a>
+      <a href="library.html" data-page="library"><span>04</span>作品库</a>
+      <a href="contact.html" data-page="contact"><span>05</span>联系</a>
+  </nav>
+  <div class="mm-meta">
+    <span>13662266739@163.com</span>
+    <span>深圳 · 2026</span>
+  </div>
+</div>
+
+<main id="top" class="page-main">
+<h1 class="sr-only">关于我 · 陈嘉宏</h1>
+<!-- 02 关于我 -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="badge-stage reveal">
+        <div class="badge-pin" aria-hidden="true"><span></span></div>
+        <div class="badge-hanger" id="badgeHanger">
+          <div class="strap" aria-hidden="true"></div>
+          <div class="strap-clip" aria-hidden="true"></div>
+          <div class="badge" id="badge" tabindex="0" role="img" aria-label="陈嘉宏的创作工牌，可拖动摆动">
+            <div class="badge-inner">
+              <div class="badge-photo">
+                <img src="assets/avatar.jpg" alt="陈嘉宏的个人照片" width="640" height="640">
+                <span class="badge-sticker">ID / 2026</span>
+              </div>
+              <div class="badge-info">
+                <div class="badge-name">陈嘉宏<span>CHEN JIAHONG</span></div>
+                <div class="badge-role">内容创作 / 影视表演</div>
+                <div class="badge-foot"><span>表演艺术 · AI 影像</span><span>SHENZHEN</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="drag-note">拖动旋转 · 松开自然回摆</p>
+      </div>
+
+      <div class="about-copy">
+        <div class="eyebrow reveal">/ 关于我</div>
+        <h2 class="display reveal" data-delay="60">表演、影像、AI，<br><span class="muted">都是把想法变成体验的方式。</span></h2>
+        <div class="about-text reveal" data-delay="120">
+          <p>我是陈嘉宏，一名跨媒介的内容创作者。表演是我的起点，镜头是我的语言；我喜欢从真实情绪出发，把抽象的想法变成可以被看见、被感受的表达。</p>
+          <p>我做过品牌视觉内容，也在影视片场做过演员。从策划、拍摄到后期，每一段经历都让我更理解内容如何从一句文案，走到真实的观众面前。</p>
+          <p>表演训练让我习惯先理解人物，再开始表达；AI 与新媒体工具让我把创意更快地变成作品。现在我在香港岭南大学读 MScATB，继续探索智能媒体与数字化创作。</p>
+        </div>
+        <div class="about-meta reveal" data-delay="180">
+          <div class="meta-school">
+            <span class="uni-mark" aria-hidden="true">
+              <svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="29" fill="#a3212b"/><circle cx="30" cy="30" r="24" fill="none" stroke="#f2e8d8" stroke-width="1.2"/><path d="M30 15L36 28L30 25L24 28Z" fill="#f2e8d8"/><path d="M18 34H42M20 39H40" stroke="#f2e8d8" stroke-width="1.4"/><text x="30" y="49" text-anchor="middle" font-family="Georgia, serif" font-size="7.5" fill="#f2e8d8" letter-spacing=".8">LINGNAN</text></svg>
+            </span>
+            <div><strong>香港岭南大学</strong><span>MScATB · 硕士研究生在读</span></div>
+          </div>
+          <div class="meta-loc"><strong>深圳</strong><span>内容创作 · AI 影像 · 品牌视觉</span></div>
+        </div>
+        <div class="about-facts reveal" data-delay="200">
+          <span>2004.03 · 深圳</span>
+          <span>语言 · 普通话 / 粤语 / 基础英语</span>
+          <span>CERT · 雅思 5.5</span>
+        </div>
+        <a class="text-link reveal" data-delay="240" href="#skills">我的工具与技能 <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </section>
+
+<!-- 03 能力 -->
+  <section class="capabilities section" id="skills">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow reveal">CAPABILITIES / 技能树</div>
+        <h2 class="display reveal" data-delay="60">从表演，<br><span class="muted">到创作，再到实现。</span></h2>
+        <p class="sec-sub reveal" data-delay="120">把不同的能力串起来，让每一次表达都真正落地。</p>
+      </div>
+      <div class="skill-grid reveal" data-delay="120">
+        <article class="skill-card" style="--accent:#1a47e8">
+          <div class="skill-top"><span class="skill-index">01 / PERFORMANCE</span><span class="diamond" aria-hidden="true">◇</span></div>
+          <h3>镜头表演</h3>
+          <p>在镜头前完成情绪、动作与角色的稳定输出。</p>
+          <a class="skill-link" href="experience.html">查看相关经历 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="skill-card" style="--accent:#f05024">
+          <div class="skill-top"><span class="skill-index">02 / SCRIPT</span><span class="diamond" aria-hidden="true">◇</span></div>
+          <h3>剧本解读</h3>
+          <p>从文本里拆解人物动机、关系与场景行动。</p>
+          <a class="skill-link" href="experience.html">查看相关经历 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="skill-card" style="--accent:#c9e94f">
+          <div class="skill-top"><span class="skill-index">03 / CONTENT</span><span class="diamond" aria-hidden="true">◇</span></div>
+          <h3>内容策划</h3>
+          <p>把想法拆成选题、脚本与可执行的拍摄计划。</p>
+          <a class="skill-link" href="work.html">查看相关案例 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="skill-card" style="--accent:#2f63d8">
+          <div class="skill-top"><span class="skill-index">04 / VISUAL</span><span class="diamond" aria-hidden="true">◇</span></div>
+          <h3>品牌视觉</h3>
+          <p>珠宝产品演绎、画面构图与品牌调性把控。</p>
+          <a class="skill-link" href="work.html">查看相关案例 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="skill-card" style="--accent:#f2b60f">
+          <div class="skill-top"><span class="skill-index">05 / EDIT</span><span class="diamond" aria-hidden="true">◇</span></div>
+          <h3>短视频剪辑</h3>
+          <p>剪映全流程，节奏、包装与成片交付。</p>
+          <a class="skill-link" href="work.html">查看相关案例 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="skill-card" style="--accent:#b9d94b">
+          <div class="skill-top"><span class="skill-index">06 / AI CREATION</span><span class="diamond" aria-hidden="true">◇</span></div>
+          <h3>AI 内容创作</h3>
+          <p>用 AI 工具辅助生成、提效与新媒体表达。</p>
+          <a class="skill-link" href="library.html">查看相关作品 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="skill-card" style="--accent:#8a8a84">
+          <div class="skill-top"><span class="skill-index">07 / COLLABORATION</span><span class="diamond" aria-hidden="true">◇</span></div>
+          <h3>现场协作</h3>
+          <p>片场走位、团队沟通与拍摄流程优化。</p>
+          <a class="skill-link" href="experience.html">查看相关经历 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="skill-card" style="--accent:#1f1f1f">
+          <div class="skill-top"><span class="skill-index">08 / GROWTH</span><span class="diamond" aria-hidden="true">◇</span></div>
+          <h3>学习与落地</h3>
+          <p>智能媒体课程、项目实操与快速适应能力。</p>
+          <a class="skill-link" href="library.html">查看学习项目 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="skill-card skill-cta">
+          <div class="skill-top"><span class="skill-index">09 / SAY HELLO</span><span class="diamond" aria-hidden="true">◇</span></div>
+          <h3>一起做点<br>真的东西。</h3>
+          <p>有内容、影像或表演项目，欢迎直接联系。</p>
+          <a class="skill-link" href="contact.html">联系我 <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="page-foot">
+  <div class="container page-foot-inner">
+    <div class="pf-left">
+      <span>© 2026 陈嘉宏 / CHEN JIAHONG</span>
+      <a href="index.html">回到工作室 ↗</a>
+    </div>
+    <a class="pf-next" href="experience.html" data-magnetic>
+      <span>
+        <span class="pf-next-kicker">NEXT / 02</span>
+        <span class="pf-next-title">个人经历</span>
+      </span>
+      <span class="pf-arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

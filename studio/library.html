@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ece9e2">
+<title>作品库 · 陈嘉宏 / CHEN JIAHONG</title>
+<meta name="description" content="按媒介浏览陈嘉宏的影视表演、品牌视觉、AI 创作、影像记录与学习项目。">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  try {
+    var hasSpace = new URLSearchParams(location.search).has('space');
+    var storedSpace = false;
+    try { storedSpace = sessionStorage.getItem('spaceTransition') === '1'; } catch (e) {}
+    if (hasSpace || storedSpace) {
+      document.documentElement.classList.add('is-arriving');
+    }
+  } catch (e) {}
+  document.documentElement.classList.add('js');
+</script>
+<noscript><style>#preloader{display:none!important}body.is-loading{overflow:auto!important}.js .reveal{opacity:1!important;transform:none!important}.page-transition{display:none!important}</style></noscript>
+</head>
+<body class="page page-library" data-page="library" data-page-file="library.html">
+
+<div class="page-transition" id="pageTransition" aria-hidden="true">
+  <div class="pt-paper">
+    <div class="pt-head">
+      <span>CHEN JIAHONG / PORTFOLIO 2026</span>
+      <span class="pt-num" id="ptNum">04 / 05</span>
+    </div>
+    <div class="pt-center">
+      <span class="pt-en" id="ptEn">LIBRARY</span>
+      <span class="pt-cn" id="ptCn">作品库</span>
+      <span class="pt-rule" aria-hidden="true"></span>
+      <span class="pt-status"><i aria-hidden="true"></i> PRINTING PAGE</span>
+    </div>
+    <div class="pt-foot">
+      <span>SHENZHEN · CHINA / 2026</span>
+      <span class="pt-barcode" aria-hidden="true"></span>
+    </div>
+  </div>
+  <div class="pt-printer" aria-hidden="true">
+    <span class="pt-slot"></span>
+    <span class="pt-knob pt-knob-1"></span>
+    <span class="pt-knob pt-knob-2"></span>
+    <span class="pt-led"></span>
+    <span class="pt-brand">JIAHONG / PRINT</span>
+  </div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<header class="site-nav" id="siteNav">
+  <a class="brand" href="index.html" aria-label="陈嘉宏 个人简历 首页">
+    <span class="brand-cn">陈嘉宏</span>
+    <span class="brand-en">CHEN JIAHONG</span>
+    <span class="brand-year">PORTFOLIO 2026</span>
+  </a>
+  <nav class="nav-menu" aria-label="主导航">
+      <a href="about.html" data-page="about">关于我</a>
+      <a href="experience.html" data-page="experience">个人经历</a>
+      <a href="work.html" data-page="work">代表作品</a>
+      <a href="library.html" data-page="library" class="is-current" aria-current="page">作品库</a>
+      <a href="contact.html" data-page="contact" class="nav-contact" data-magnetic>联系</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="打开菜单">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="移动端导航">
+      <a href="about.html" data-page="about"><span>01</span>关于我</a>
+      <a href="experience.html" data-page="experience"><span>02</span>个人经历</a>
+      <a href="work.html" data-page="work"><span>03</span>代表作品</a>
+      <a href="library.html" data-page="library" class="is-current" aria-current="page"><span>04</span>作品库</a>
+      <a href="contact.html" data-page="contact"><span>05</span>联系</a>
+  </nav>
+  <div class="mm-meta">
+    <span>13662266739@163.com</span>
+    <span>深圳 · 2026</span>
+  </div>
+</div>
+
+<main id="top" class="page-main">
+<h1 class="sr-only">作品库 · 陈嘉宏</h1>
+<!-- 06 作品库 -->
+  <section class="library section" id="library">
+    <div class="container">
+      <div class="library-head">
+        <h2 class="display reveal">作品库</h2>
+        <p class="reveal" data-delay="80">按媒介进入不同创作现场，也可以从工作室中的设备直接抵达。</p>
+      </div>
+      <div class="lib-tabs reveal" data-delay="100" role="tablist" aria-label="作品分类">
+        <a class="lib-tab is-active" role="tab" aria-selected="true" href="library.html#cat-film" data-target="cat-film"><span>01</span>影视表演</a>
+        <a class="lib-tab" role="tab" aria-selected="false" href="library.html#cat-brand" data-target="cat-brand"><span>02</span>品牌视觉</a>
+        <a class="lib-tab" role="tab" aria-selected="false" href="library.html#cat-ai" data-target="cat-ai"><span>03</span>AI 创作</a>
+        <a class="lib-tab" role="tab" aria-selected="false" href="library.html#cat-image" data-target="cat-image"><span>04</span>影像记录</a>
+        <a class="lib-tab" role="tab" aria-selected="false" href="#cat-study" data-target="cat-study"><span>05</span>学习项目</a>
+      </div>
+      <div class="lib-sections" id="libSections"></div>
+    </div>
+  </section>
+</main>
+<footer class="page-foot">
+  <div class="container page-foot-inner">
+    <div class="pf-left">
+      <span>© 2026 陈嘉宏 / CHEN JIAHONG</span>
+      <a href="index.html">回到工作室 ↗</a>
+    </div>
+    <a class="pf-next" href="contact.html" data-magnetic>
+      <span>
+        <span class="pf-next-kicker">NEXT / 05</span>
+        <span class="pf-next-title">联系</span>
+      </span>
+      <span class="pf-arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

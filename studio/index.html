@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ece9e2">
+<title>陈嘉宏 · 个人简历 / 工作室</title>
+<meta name="description" content="陈嘉宏的个人简历与作品集，从一个可以进入的工作室开始。">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  try {
+    var hasSpace = new URLSearchParams(location.search).has('space');
+    var storedSpace = false;
+    try { storedSpace = sessionStorage.getItem('spaceTransition') === '1'; } catch (e) {}
+    if (hasSpace || storedSpace) {
+      document.documentElement.classList.add('is-arriving');
+    }
+  } catch (e) {}
+  document.documentElement.classList.add('js');
+</script>
+<noscript><style>#preloader{display:none!important}body.is-loading{overflow:auto!important}.js .reveal{opacity:1!important;transform:none!important}.page-transition{display:none!important}</style></noscript>
+</head>
+<body class="page page-home is-loading" data-page="home" data-page-file="index.html">
+
+<div class="page-transition" id="pageTransition" aria-hidden="true">
+  <div class="pt-paper">
+    <div class="pt-head">
+      <span>CHEN JIAHONG / PORTFOLIO 2026</span>
+      <span class="pt-num" id="ptNum">00 / 05</span>
+    </div>
+    <div class="pt-center">
+      <span class="pt-en" id="ptEn">STUDIO</span>
+      <span class="pt-cn" id="ptCn">工作室</span>
+      <span class="pt-rule" aria-hidden="true"></span>
+      <span class="pt-status"><i aria-hidden="true"></i> PRINTING PAGE</span>
+    </div>
+    <div class="pt-foot">
+      <span>SHENZHEN · CHINA / 2026</span>
+      <span class="pt-barcode" aria-hidden="true"></span>
+    </div>
+  </div>
+  <div class="pt-printer" aria-hidden="true">
+    <span class="pt-slot"></span>
+    <span class="pt-knob pt-knob-1"></span>
+    <span class="pt-knob pt-knob-2"></span>
+    <span class="pt-led"></span>
+    <span class="pt-brand">JIAHONG / PRINT</span>
+  </div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<header class="site-nav" id="siteNav">
+  <a class="brand" href="index.html" aria-label="陈嘉宏 个人简历 首页">
+    <span class="brand-cn">陈嘉宏</span>
+    <span class="brand-en">CHEN JIAHONG</span>
+    <span class="brand-year">PORTFOLIO 2026</span>
+  </a>
+  <nav class="nav-menu" aria-label="主导航">
+      <a href="about.html" data-page="about">关于我</a>
+      <a href="experience.html" data-page="experience">个人经历</a>
+      <a href="work.html" data-page="work">代表作品</a>
+      <a href="library.html" data-page="library">作品库</a>
+      <a href="contact.html" data-page="contact" class="nav-contact" data-magnetic>联系</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="打开菜单">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="移动端导航">
+      <a href="about.html" data-page="about"><span>01</span>关于我</a>
+      <a href="experience.html" data-page="experience"><span>02</span>个人经历</a>
+      <a href="work.html" data-page="work"><span>03</span>代表作品</a>
+      <a href="library.html" data-page="library"><span>04</span>作品库</a>
+      <a href="contact.html" data-page="contact"><span>05</span>联系</a>
+  </nav>
+  <div class="mm-meta">
+    <span>13662266739@163.com</span>
+    <span>深圳 · 2026</span>
+  </div>
+</div>
+
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="pre-top">
+    <span>陈嘉宏 CHEN JIAHONG</span>
+    <span>/ PORTFOLIO 2026</span>
+  </div>
+  <div class="pre-center">
+    <div class="hello">hello</div>
+    <div class="pre-rule"><span id="preFill"></span></div>
+    <div class="pre-meta"><span>正在准备</span><span id="prePct">0%</span></div>
+  </div>
+  <div class="pre-bottom">
+    <span>个人简历 · 互动版</span>
+    <span>SHENZHEN / 2026</span>
+  </div>
+</div>
+<main id="main" class="page-main">
+<!-- 01 工作室 Hero -->
+  <section class="hero" id="top" aria-label="互动工作室">
+    <h1 class="sr-only">陈嘉宏 · 个人简历：内容创作、影视表演与 AI 影像</h1>
+    <div class="hero-bg"></div>
+    <div class="scene-wrap" id="sceneWrap">
+      <div class="scene-tilt" id="sceneTilt">
+        <svg class="room-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="roomTitle roomDesc">
+          <title id="roomTitle">陈嘉宏的创意工作室</title>
+          <desc id="roomDesc">一张黑色工作桌、iMac、相机与墙上的唱片和照片墙，构成一间米色的创作工作室。</desc>
+          <defs>
+            <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#dad6ce"/>
+              <stop offset=".5" stop-color="#e8e5de"/>
+              <stop offset="1" stop-color="#f1efe9"/>
+            </linearGradient>
+            <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e2ded5"/>
+              <stop offset=".6" stop-color="#eae7e0"/>
+              <stop offset="1" stop-color="#efede7"/>
+            </linearGradient>
+            <linearGradient id="deskGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2a2a2a"/>
+              <stop offset=".45" stop-color="#161616"/>
+              <stop offset="1" stop-color="#0a0a0a"/>
+            </linearGradient>
+            <linearGradient id="screenGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#dfe8ec"/>
+              <stop offset=".55" stop-color="#eef1ef"/>
+              <stop offset="1" stop-color="#f7f6f1"/>
+            </linearGradient>
+            <linearGradient id="chairGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#242424"/>
+              <stop offset=".6" stop-color="#111111"/>
+              <stop offset="1" stop-color="#050505"/>
+            </linearGradient>
+            <linearGradient id="cabinetGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5a4030"/>
+              <stop offset=".55" stop-color="#3b2a20"/>
+              <stop offset="1" stop-color="#241913"/>
+            </linearGradient>
+            <radialGradient id="wallLight" cx=".52" cy=".38" r=".62">
+              <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+              <stop offset=".65" stop-color="#ffffff" stop-opacity=".1"/>
+              <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="screenGlare" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffffff" stop-opacity=".5"/>
+              <stop offset=".5" stop-color="#ffffff" stop-opacity="0"/>
+              <stop offset="1" stop-color="#ffffff" stop-opacity=".16"/>
+            </linearGradient>
+            <filter id="drop" x="-40%" y="-40%" width="180%" height="180%">
+              <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#4f483b" flood-opacity=".24"/>
+            </filter>
+            <filter id="blur18"><feGaussianBlur stdDeviation="18"/></filter>
+            <filter id="blur10"><feGaussianBlur stdDeviation="10"/></filter>
+            <filter id="blur4"><feGaussianBlur stdDeviation="4"/></filter>
+            <clipPath id="screenClip"><rect x="671" y="341" width="258" height="178" rx="3"/></clipPath>
+            <clipPath id="badgePhotoClip"><rect x="-42" y="16" width="84" height="86" rx="2"/></clipPath>
+          </defs>
+
+          <g id="world" transform="translate(130 110) scale(0.72)">
+          <!-- 墙与地面 -->
+          <g id="roomBg">
+            <rect x="-520" y="-520" width="2580" height="1132" fill="url(#wallGrad)"/>
+            <rect x="-520" y="612" width="2580" height="1300" fill="url(#floorGrad)"/>
+            <ellipse cx="760" cy="380" rx="790" ry="480" fill="url(#wallLight)"/>
+            <rect x="-520" y="-520" width="690" height="1132" fill="#d6d2c9" opacity=".26"/>
+            <path d="M170 -520V612" stroke="#c6c1b7" stroke-width="1.2" opacity=".4"/>
+            <rect x="-520" y="612" width="690" height="1300" fill="#e0dcd3" opacity=".3"/>
+            <path d="M-520 612H2060" stroke="#cbc6bb" stroke-width="2" opacity=".75"/>
+            <rect x="-520" y="612" width="2580" height="5" fill="#d8d3c8" opacity=".65"/>
+            <ellipse cx="730" cy="680" rx="660" ry="150" fill="#ffffff" opacity=".22" filter="url(#blur18)"/>
+            <ellipse cx="720" cy="805" rx="540" ry="120" fill="#cfc9bc" opacity=".28" filter="url(#blur18)"/>
+          </g>
+
+          <!-- 墙上唱片 -->
+          <g id="vinyl" transform="translate(520 238) rotate(-2)" filter="url(#drop)">
+            <rect x="-118" y="-118" width="236" height="236" rx="10" fill="#f4f2ec"/>
+            <rect x="-106" y="-106" width="212" height="212" fill="#e8e4db"/>
+            <circle r="95" fill="#141414"/>
+            <g fill="none" stroke="#303030" stroke-width=".8" opacity=".85">
+              <circle r="84"/><circle r="73"/><circle r="62"/><circle r="51"/><circle r="40"/>
+            </g>
+            <circle r="26" fill="#2f63d8"/>
+            <circle r="5" fill="#f1efe9"/>
+            <path d="M72-92C54-58 42-34 32-9" stroke="#1b1b1b" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <circle cx="72" cy="-92" r="9" fill="#1b1b1b"/>
+            <circle cx="32" cy="-9" r="4" fill="#d9b26a"/>
+          </g>
+
+          <!-- 墙上的工牌 -->
+          <g id="wallBadge" transform="translate(520 356)">
+            <path d="M0 0C-4 24-10 44-18 64" stroke="#191919" stroke-width="3.5" fill="none"/>
+            <circle cx="0" cy="1" r="4" fill="#111"/>
+            <g transform="translate(-14 62) rotate(-8)" filter="url(#drop)">
+              <rect x="-56" y="0" width="112" height="148" rx="9" fill="#101010"/>
+              <rect x="-46" y="10" width="92" height="128" rx="3" fill="#f8f6f0"/>
+              <image href="assets/avatar.jpg" x="-42" y="16" width="84" height="86" preserveAspectRatio="xMidYMid slice" clip-path="url(#badgePhotoClip)"/>
+              <text x="0" y="120" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="13" fill="#111">陈嘉宏</text>
+              <text x="0" y="132" text-anchor="middle" font-family="Cascadia Mono, monospace" font-size="5" letter-spacing=".6" fill="#8a8a84">CHEN JIAHONG</text>
+              <circle cx="-40" cy="20" r="2.5" fill="#c9e94f"/>
+            </g>
+          </g>
+
+          <!-- 照片墙 -->
+          <g id="corkboard" transform="translate(1128 332) rotate(-1.4)" filter="url(#drop)">
+            <rect x="-156" y="-114" width="312" height="228" rx="4" fill="#151515"/>
+            <rect x="-144" y="-102" width="288" height="204" fill="#c9b183"/>
+            <g opacity=".35" stroke="#a8916a" stroke-width="1">
+              <path d="M-144-42H144M-144 18H144M-50-102V102M46-102V102"/>
+            </g>
+            <g transform="rotate(-6 -110 -50)">
+              <rect x="-146" y="-86" width="74" height="86" fill="#f7f4ec"/>
+              <image href="assets/avatar.jpg" x="-142" y="-82" width="66" height="66" preserveAspectRatio="xMidYMid slice"/>
+              <rect x="-142" y="-14" width="66" height="10" fill="#f7f4ec"/>
+              <circle cx="-110" cy="-80" r="4" fill="#c94b3b"/>
+            </g>
+            <g transform="rotate(4 20 -52)">
+              <rect x="-24" y="-88" width="88" height="66" fill="#efe4c8"/>
+              <g stroke="#6b604d" stroke-width="1.6" opacity=".65">
+                <path d="M-12-70H52M-12-60H46M-12-50H56M-12-40H38"/>
+              </g>
+              <circle cx="20" cy="-82" r="4" fill="#2c2c2c"/>
+            </g>
+            <g transform="rotate(6 110 -40)">
+              <rect x="82" y="-80" width="58" height="80" fill="#1d1d1d"/>
+              <path d="M92-64H130M92-50H120M92-36H126M92-22H112" stroke="#ddd8cc" stroke-width="1.4" opacity=".65"/>
+              <circle cx="110" cy="-74" r="4" fill="#c9e94f"/>
+            </g>
+            <g transform="rotate(-3 24 55)">
+              <rect x="-46" y="34" width="140" height="48" fill="#f2ecdc"/>
+              <path d="M-34 48H68M-34 58H56M-34 68H74" stroke="#8d7c60" stroke-width="1.4" opacity=".6"/>
+              <circle cx="24" cy="40" r="4" fill="#c94b3b"/>
+            </g>
+            <path d="M-144-102H144" stroke="#000" stroke-width="2" opacity=".08"/>
+          </g>
+
+          <!-- 木柜 -->
+          <g id="cabinet">
+            <ellipse cx="372" cy="622" rx="130" ry="16" fill="#aaa395" opacity=".45" filter="url(#blur10)"/>
+            <path d="M252 380H486L508 358H276Z" fill="#8a694d"/>
+            <rect x="252" y="380" width="234" height="232" fill="url(#cabinetGrad)"/>
+            <rect x="264" y="392" width="98" height="208" fill="#3a281e"/>
+            <rect x="376" y="392" width="98" height="208" fill="#412d22"/>
+            <rect x="273" y="401" width="80" height="190" fill="none" stroke="#5e4331" stroke-width="1.4"/>
+            <rect x="385" y="401" width="80" height="190" fill="none" stroke="#5e4331" stroke-width="1.4"/>
+            <circle cx="354" cy="500" r="4" fill="#c8a25f"/>
+            <circle cx="384" cy="500" r="4" fill="#c8a25f"/>
+            <rect x="252" y="604" width="234" height="8" fill="#1a1310"/>
+            <path d="M252 380H486" stroke="#a98664" stroke-width="2" opacity=".5"/>
+          </g>
+
+          <!-- 桌子 -->
+          <g id="desk">
+            <ellipse cx="700" cy="710" rx="400" ry="52" fill="#8f897b" opacity=".5" filter="url(#blur10)"/>
+            <path d="M330 600H1010L1066 550H393Z" fill="url(#deskGrad)" stroke="#202020" stroke-width="1.5"/>
+            <path d="M330 600H1010V618H330Z" fill="#0a0a0a"/>
+            <path d="M330 600L393 550V568L330 618Z" fill="#070707"/>
+            <path d="M393 551H1065" stroke="#3a3a3a" stroke-width="1.2" opacity=".7"/>
+            <rect x="376" y="618" width="28" height="112" rx="4" fill="#111"/>
+            <rect x="958" y="618" width="28" height="112" rx="4" fill="#111"/>
+            <rect x="360" y="726" width="60" height="8" rx="4" fill="#111"/>
+            <rect x="942" y="726" width="60" height="8" rx="4" fill="#111"/>
+            <rect x="432" y="678" width="500" height="6" rx="3" fill="#0b0b0b" opacity=".7"/>
+            <rect x="432" y="678" width="500" height="2" fill="#2e2e2e" opacity=".5"/>
+          </g>
+
+          <!-- 桌面物件 -->
+          <g id="deskProps">
+            <!-- 相机 -->
+            <g transform="translate(420 548)">
+              <rect x="0" y="14" width="92" height="58" rx="10" fill="#0e0e0e"/>
+              <rect x="12" y="4" width="30" height="16" rx="5" fill="#171717"/>
+              <rect x="62" y="2" width="16" height="12" rx="3" fill="#1c1c1c"/>
+              <circle cx="46" cy="43" r="24" fill="#1d1d1d"/>
+              <circle cx="46" cy="43" r="17" fill="#2c3338"/>
+              <circle cx="46" cy="43" r="9" fill="#0a0d10"/>
+              <circle cx="41" cy="37" r="4" fill="#6f8b95" opacity=".8"/>
+              <rect x="6" y="60" width="80" height="5" rx="2.5" fill="#050505"/>
+              <circle cx="82" cy="22" r="3" fill="#c9e94f"/>
+            </g>
+            <!-- 书 -->
+            <g transform="translate(520 552)">
+              <g transform="rotate(-2 60 20)">
+                <rect x="0" y="44" width="84" height="14" rx="2" fill="#e9e4d8"/>
+                <rect x="4" y="30" width="78" height="14" rx="2" fill="#f0c94b"/>
+                <rect x="8" y="16" width="74" height="14" rx="2" fill="#b9d94b"/>
+                <rect x="12" y="2" width="70" height="14" rx="2" fill="#1d1d1d"/>
+                <path d="M20 9H70M24 23H78M18 37H74" stroke="#222" stroke-width="1" opacity=".35"/>
+              </g>
+            </g>
+            <!-- 杯子 -->
+            <g transform="translate(632 554)">
+              <path d="M0 8H34L31 44Q30 50 24 50H10Q4 50 3 44Z" fill="#141414"/>
+              <path d="M34 16C46 16 46 34 34 36" stroke="#141414" stroke-width="5" fill="none"/>
+              <path d="M15 0L12-24M23 1L22-18" stroke="#2a2a2a" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <!-- 显示器 -->
+            <g id="monitor">
+              <ellipse cx="800" cy="588" rx="92" ry="8" fill="#8f897c" opacity=".35" filter="url(#blur4)"/>
+              <path d="M788 518H812L824 572H776Z" fill="#cbc8c0"/>
+              <path d="M770 572H830L842 584H758Z" fill="#dad7cf"/>
+              <path d="M776 572H824" stroke="#b7b3aa" stroke-width="1.2"/>
+              <rect x="659" y="330" width="282" height="201" rx="10" fill="#0c0c0c"/>
+              <rect x="671" y="341" width="258" height="178" rx="3" fill="url(#screenGrad)"/>
+              <g clip-path="url(#screenClip)">
+                <circle cx="700" cy="368" r="4" fill="#c9e94f"/>
+                <text x="800" y="445" text-anchor="middle" font-family="Segoe Script, Brush Script MT, cursive" font-size="54" fill="#1c1c1c" opacity=".82">hello</text>
+                <text x="792" y="468" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="7.5" letter-spacing="2.2" fill="#77776f">CHEN JIAHONG</text>
+                <path d="M900 508H915" stroke="#1e1e1e" stroke-width="1.2" opacity=".5"/>
+                <text x="914" y="511" text-anchor="end" font-family="Cascadia Mono, Consolas, monospace" font-size="6.5" letter-spacing="1" fill="#8a8a82">ENTER ↗</text>
+                <polygon points="760,341 900,341 760,519 700,519" fill="url(#screenGlare)" opacity=".55"/>
+                <rect x="671" y="341" width="258" height="178" fill="none" stroke="#1e1e1e" stroke-width="1" opacity=".15"/>
+              </g>
+              <circle cx="800" cy="525" r="2.2" fill="#3a3a3a"/>
+              <rect x="671" y="341" width="258" height="178" rx="3" fill="transparent" class="screen-hit" id="screenHit" tabindex="0" role="button" aria-label="单击进入关于我"></rect>
+              <rect x="659" y="330" width="282" height="201" rx="10" fill="none" stroke="#2c2c2c" stroke-width="1"/>
+            </g>
+            <!-- 键盘与鼠标 -->
+            <g transform="translate(742 574)">
+              <rect x="0" y="0" width="170" height="26" rx="6" fill="#101010" stroke="#2a2a2a" stroke-width="1"/>
+              <g stroke="#2f2f2f" stroke-width="1">
+                <path d="M8 7H162M8 13H162M8 19H162"/>
+                <path d="M34 4V23M62 4V23M90 4V23M118 4V23M146 4V23"/>
+              </g>
+            </g>
+            <ellipse cx="948" cy="586" rx="10" ry="15" fill="#151515" transform="rotate(-8 948 586)"/>
+            <ellipse cx="948" cy="580" rx="4" ry="7" fill="#2a2a2a" transform="rotate(-8 948 580)"/>
+            <!-- Switch -->
+            <g transform="translate(900 540) rotate(-4)">
+              <rect x="0" y="0" width="104" height="52" rx="7" fill="#e9e6df" stroke="#c9c5bc" stroke-width="1"/>
+              <rect x="14" y="5" width="76" height="42" rx="3" fill="#161616"/>
+              <rect x="0" y="0" width="14" height="52" rx="5" fill="#8fd6ea"/>
+              <rect x="90" y="0" width="14" height="52" rx="5" fill="#f08c8c"/>
+              <circle cx="7" cy="14" r="3" fill="#23323b"/>
+              <circle cx="7" cy="38" r="3" fill="#23323b"/>
+              <circle cx="97" cy="14" r="3" fill="#432326"/>
+              <circle cx="97" cy="38" r="3" fill="#432326"/>
+              <rect x="24" y="12" width="56" height="22" rx="2" fill="#0b0b0b"/>
+              <path d="M30 20H74" stroke="#3b3b3b" stroke-width="2"/>
+            </g>
+            <!-- 显示器线 -->
+            <path d="M830 585C870 610 900 610 930 595" stroke="#2a2a2a" stroke-width="2.5" fill="none" opacity=".8"/>
+          </g>
+
+          <!-- 办公椅 -->
+          <g id="chair">
+            <ellipse cx="770" cy="846" rx="150" ry="24" fill="#a9a395" opacity=".4" filter="url(#blur10)"/>
+            <g stroke="#141414" stroke-width="11" stroke-linecap="round">
+              <path d="M770 780L668 818M770 780L710 842M770 780L826 838M770 780L862 806M770 780L800 842"/>
+            </g>
+            <g fill="#0c0c0c">
+              <circle cx="664" cy="822" r="11"/><circle cx="707" cy="845" r="11"/><circle cx="828" cy="841" r="11"/><circle cx="865" cy="808" r="11"/><circle cx="801" cy="845" r="10"/>
+            </g>
+            <rect x="758" y="736" width="24" height="52" rx="5" fill="#1a1a1a"/>
+            <path d="M620 738Q612 718 642 716H846Q876 718 870 742L854 778Q849 788 831 788H656Q636 788 630 773Z" fill="#121212"/>
+            <path d="M640 722H850" stroke="#333" stroke-width="2" opacity=".5"/>
+            <path d="M658 604Q656 584 686 584H818Q848 584 850 612L836 716Q833 732 814 732H690Q670 732 667 714Z" fill="url(#chairGrad)" stroke="#242424" stroke-width="1.5"/>
+            <path d="M682 606H822" stroke="#3b3b3b" stroke-width="1.4" opacity=".65"/>
+            <path d="M674 636H830M670 680H834" stroke="#242424" stroke-width="1" opacity=".8"/>
+            <path d="M654 702V750Q654 762 668 762H680" stroke="#1d1d1d" stroke-width="13" fill="none" stroke-linecap="round"/>
+            <path d="M846 702V750Q846 762 832 762H820" stroke="#1d1d1d" stroke-width="13" fill="none" stroke-linecap="round"/>
+            <path d="M620 694H660" stroke="#1b1b1b" stroke-width="10" stroke-linecap="round"/>
+            <path d="M880 694H840" stroke="#1b1b1b" stroke-width="10" stroke-linecap="round"/>
+          </g>
+
+          <!-- 环境光影 -->
+          <g id="roomAtmosphere" pointer-events="none">
+            <ellipse cx="800" cy="330" rx="360" ry="220" fill="#ffffff" opacity=".14" filter="url(#blur18)"/>
+            <ellipse cx="450" cy="760" rx="260" ry="40" fill="#ffffff" opacity=".16" filter="url(#blur18)"/>
+            <path d="M-520 612H2060" stroke="#b8b2a6" stroke-width="1" opacity=".35"/>
+          </g>
+
+          <!-- 可点击的工作室物件 -->
+          <g id="hotspots">
+            <rect class="scene-hotspot" data-action="music" x="402" y="120" width="236" height="236" fill="transparent" role="button" tabindex="0" aria-label="单击唱片，播放背景音乐"/>
+            <rect class="scene-hotspot" data-action="library" x="972" y="218" width="312" height="228" fill="transparent" role="button" tabindex="0" aria-label="单击照片墙，进入作品库"/>
+            <rect class="scene-hotspot" data-action="experience" x="450" y="410" width="130" height="165" fill="transparent" role="button" tabindex="0" aria-label="单击工牌，查看个人经历"/>
+            <rect class="scene-hotspot" data-action="experience" x="252" y="358" width="234" height="186" fill="transparent" role="button" tabindex="0" aria-label="单击储物柜，查看个人经历"/>
+          </g>
+          </g>
+        </svg>
+      </div>
+      <div class="screen-glow" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero-ui">
+      <div class="hero-hint"><span class="dot"></span>单击查看 · 双击进入</div>
+      <div class="hero-tools">
+        <button class="pill" id="viewBtn" type="button" aria-pressed="false">调整视角</button>
+        <button class="pill" id="lightBtn" type="button" aria-pressed="false">调整光线</button>
+      </div>
+      <button class="pill music-btn" id="musicBtn" type="button" aria-pressed="false">
+        <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="music-label">背景音乐 · 单击播放</span>
+      </button>
+      <div class="hero-tags" aria-label="快速导航">
+        <a href="experience.html"><span class="tag-dot"></span>个人经历</a>
+        <a href="library.html#cat-film"><span class="tag-dot"></span>影视表演</a>
+        <a href="library.html#cat-brand"><span class="tag-dot"></span>品牌视觉</a>
+        <a href="library.html#cat-ai"><span class="tag-dot"></span>AI 创作</a>
+        <a href="library.html#cat-image"><span class="tag-dot"></span>影像记录</a>
+      </div>
+      <div class="scroll-note">点击标签 · 切换页面 <span aria-hidden="true">→</span></div>
+    </div>
+  </section>
+</main>
+
+<script src="js/site.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#e8dfd0"/>
+  <g fill="none" stroke="#171310" stroke-opacity=".14">
+    <path d="M0 90H1200M0 650H1200"/>
+    <path d="M60 0V720M1140 0V720"/>
+  </g>
+
+  <text x="64" y="52" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#a63a2a">03 / INFORMATION ARCHITECTURE</text>
+  <text x="64" y="118" font-family="SimSun, serif" font-size="46" fill="#171310">纸上工作室 · 空间即目录</text>
+  <text x="66" y="150" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#887d6f">PAPER STUDIO — 6 PAGES, 0 DEPENDENCIES</text>
+
+  <!-- home box -->
+  <g>
+    <rect x="64" y="196" width="360" height="330" fill="#f2ece1" stroke="#171310"/>
+    <rect x="64" y="196" width="360" height="34" fill="#171310"/>
+    <text x="80" y="219" font-family="Georgia, serif" font-size="12" letter-spacing="2" fill="#f2ece1">00 / STUDIO — 首页</text>
+    <text x="82" y="264" font-family="SimSun, serif" font-size="24" fill="#171310">等距工作室</text>
+    <text x="82" y="290" font-family="SimSun, serif" font-size="12" fill="#887d6f">一个房间的动线，就是导航</text>
+
+    <g font-family="SimSun, serif" font-size="13" fill="#3e372e">
+      <text x="82" y="332">● 唱片</text><text x="150" y="332" fill="#887d6f">环境音 / Web Audio</text>
+      <text x="82" y="362">● 照片墙</text><text x="150" y="362" fill="#887d6f">作品库</text>
+      <text x="82" y="392">● 工牌</text><text x="150" y="392" fill="#887d6f">关于我（可拖拽）</text>
+      <text x="82" y="422">● 木柜</text><text x="150" y="422" fill="#887d6f">个人经历</text>
+      <text x="82" y="452">● iMac 屏</text><text x="150" y="452" fill="#887d6f">代表作品</text>
+    </g>
+    <line x1="82" y1="474" x2="406" y2="474" stroke="#171310" stroke-opacity=".2"/>
+    <text x="82" y="500" font-family="Georgia, serif" font-size="11" letter-spacing="2" fill="#a63a2a">SPACE AS DIRECTORY</text>
+  </g>
+
+  <!-- page boxes -->
+  <g font-family="SimSun, serif">
+    <g>
+      <rect x="560" y="196" width="270" height="74" fill="#f2ece1" stroke="#171310"/>
+      <text x="578" y="225" font-size="12" fill="#a63a2a">01</text>
+      <text x="610" y="225" font-size="18" fill="#171310">关于我</text>
+      <text x="610" y="248" font-size="11" fill="#887d6f">可拖拽工牌 · 技能树</text>
+    </g>
+    <g>
+      <rect x="860" y="196" width="270" height="74" fill="#f2ece1" stroke="#171310"/>
+      <text x="878" y="225" font-size="12" fill="#a63a2a">02</text>
+      <text x="910" y="225" font-size="18" fill="#171310">个人经历</text>
+      <text x="910" y="248" font-size="11" fill="#887d6f">时间线 · 滚动填充</text>
+    </g>
+    <g>
+      <rect x="560" y="308" width="270" height="74" fill="#f2ece1" stroke="#171310"/>
+      <text x="578" y="337" font-size="12" fill="#a63a2a">03</text>
+      <text x="610" y="337" font-size="18" fill="#171310">代表作品</text>
+      <text x="610" y="360" font-size="11" fill="#887d6f">封面切换 · 案例弹窗</text>
+    </g>
+    <g>
+      <rect x="860" y="308" width="270" height="74" fill="#f2ece1" stroke="#171310"/>
+      <text x="878" y="337" font-size="12" fill="#a63a2a">04</text>
+      <text x="910" y="337" font-size="18" fill="#171310">作品库</text>
+      <text x="910" y="360" font-size="11" fill="#887d6f">分类色带 · 标签联动</text>
+    </g>
+    <g>
+      <rect x="560" y="420" width="270" height="74" fill="#f2ece1" stroke="#171310"/>
+      <text x="578" y="449" font-size="12" fill="#a63a2a">05</text>
+      <text x="610" y="449" font-size="18" fill="#171310">联系</text>
+      <text x="610" y="472" font-size="11" fill="#887d6f">邮箱 · 电话 · 简历 PDF</text>
+    </g>
+    <g>
+      <rect x="860" y="420" width="270" height="74" fill="none" stroke="#a63a2a" stroke-dasharray="4 4"/>
+      <text x="878" y="449" font-size="12" fill="#a63a2a">+</text>
+      <text x="910" y="449" font-size="18" fill="#a63a2a">简历 PDF</text>
+      <text x="910" y="472" font-size="11" fill="#887d6f">站内资产 · 可下载</text>
+    </g>
+  </g>
+
+  <!-- connectors -->
+  <g fill="none" stroke="#171310" stroke-opacity=".45">
+    <path d="M424 250 C490 250 500 233 560 233"/>
+    <path d="M424 300 C500 300 500 233 560 233"/>
+    <path d="M424 380 C500 380 500 345 560 345"/>
+    <path d="M424 440 C500 440 500 345 560 345"/>
+    <path d="M424 500 C500 500 500 457 560 457"/>
+    <path d="M424 560 C500 560 500 457 560 457"/>
+  </g>
+  <g fill="#a63a2a">
+    <circle cx="424" cy="250" r="3"/><circle cx="424" cy="300" r="3"/><circle cx="424" cy="380" r="3"/>
+    <circle cx="424" cy="440" r="3"/><circle cx="424" cy="500" r="3"/><circle cx="424" cy="560" r="3"/>
+  </g>
+  <text x="466" y="590" font-family="SimSun, serif" font-size="11" fill="#887d6f">点击物件 / 标签 → 打印转场 1.08s → 新页面</text>
+
+  <!-- bottom strip -->
+  <g>
+    <line x1="64" y1="650" x2="1136" y2="650" stroke="#171310" stroke-opacity=".25"/>
+    <text x="64" y="686" font-family="Georgia, serif" font-size="12" letter-spacing="3" fill="#a63a2a">6 PAGES · 5 OBJECTS · 0 DEPENDENCIES · 1.08s TRANSITION</text>
+    <text x="1136" y="686" text-anchor="end" font-family="SimSun, serif" font-size="11" fill="#887d6f">草图 / 作者自绘 · 2026</text>
+  </g>
+</svg>
